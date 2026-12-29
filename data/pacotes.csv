@@ -1,0 +1,31 @@
+sala,pacote,itens,necessarios,recompensa
+Sala de Artesanato,Coleta de Primavera,Wild Horseradish|Daffodil|Leek|Dandelion,4,Spring Seeds x30
+Sala de Artesanato,Coleta de Verão,Grape|Spice Berry|Sweet Pea,3,Summer Seeds x30
+Sala de Artesanato,Coleta de Outono,Common Mushroom|Wild Plum|Hazelnut|Blackberry,4,Fall Seeds x30
+Sala de Artesanato,Coleta de Inverno,Winter Root|Crystal Fruit|Snow Yam|Crocus,4,Winter Seeds x30
+Sala de Artesanato,Construção,Wood x99|Wood x99|Stone x99|Hardwood x10,4,Charcoal Kiln
+Sala de Artesanato,Coleta Exótica,Coconut|Cactus Fruit|Cave Carrot|Red Mushroom|Purple Mushroom|Maple Syrup|Oak Resin|Pine Tar|Morel,5,Autumn's Bounty x5
+Despensa,Colheitas de Primavera,Parsnip|Green Bean|Cauliflower|Potato,4,Speed-Gro x20
+Despensa,Colheitas de Verão,Tomato|Hot Pepper|Blueberry|Melon,4,Quality Sprinkler
+Despensa,Colheitas de Outono,Corn|Eggplant|Pumpkin|Yam,4,Bee House
+Despensa,Colheitas de Qualidade,Parsnip x5 (ouro)|Melon x5 (ouro)|Pumpkin x5 (ouro)|Corn x5 (ouro),3,Preserves Jar
+Despensa,Animais,Large Milk|Large Brown Egg|Large Egg|Large Goat Milk|Wool|Duck Egg,5,Cheese Press
+Despensa,Artesanal,Truffle Oil|Cloth|Goat Cheese|Cheese|Honey|Jelly|Apple|Apricot|Orange|Peach|Pomegranate|Cherry,6,Keg
+Aquário,Peixes de Rio,Sunfish|Catfish|Shad|Tiger Trout,4,Bait x30
+Aquário,Peixes de Lago,Largemouth Bass|Carp|Bullhead|Sturgeon,4,Dressed Spinner
+Aquário,Peixes do Oceano,Sardine|Tuna|Red Snapper|Tilapia,4,Warp Totem: Beach x5
+Aquário,Pesca Noturna,Walleye|Bream|Eel,3,Small Glow Ring
+Aquário,Covos,Lobster|Crayfish|Crab|Cockle|Mussel|Shrimp|Snail|Periwinkle|Oyster|Clam,5,Crab Pot x3
+Aquário,Peixes Especiais,Pufferfish|Ghostfish|Sandfish|Woodskip,4,Dish O' The Sea x5
+Sala da Caldeira,Ferreiro,Copper Bar|Iron Bar|Gold Bar,3,Furnace
+Sala da Caldeira,Geólogo,Quartz|Earth Crystal|Frozen Tear|Fire Quartz,4,Omni Geode x5
+Sala da Caldeira,Aventureiro,Slime x99|Bat Wing x10|Solar Essence|Void Essence,2,Small Magnet Ring
+Quadro de Avisos,Chef,Maple Syrup|Fiddlehead Fern|Truffle|Poppy|Maki Roll|Fried Egg,6,Pink Cake x3
+Quadro de Avisos,Tintureiro,Red Mushroom|Sea Urchin|Sunflower|Duck Feather|Aquamarine|Red Cabbage,6,Seed Maker
+Quadro de Avisos,Pesquisa de Campo,Purple Mushroom|Nautilus Shell|Chub|Frozen Geode,4,Recycling Machine
+Quadro de Avisos,Forragem,Wheat x10|Hay x10|Apple x3,3,Heater
+Quadro de Avisos,Encantador,Oak Resin|Wine|Rabbit's Foot|Pomegranate,4,Gold Bar x5
+Cofre,2500g,Ouro x2500,1,Chocolate Cake x3
+Cofre,5000g,Ouro x5000,1,Quality Fertilizer x30
+Cofre,10000g,Ouro x10000,1,Lightning Rod
+Cofre,25000g,Ouro x25000,1,Crystalarium

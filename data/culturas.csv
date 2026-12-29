@@ -1,0 +1,45 @@
+nome,nome_pt,estacoes,preco_semente,origem_semente,dias,rebrota,preco_venda,por_colheita,tipo
+Blue Jazz,Jazz-azul,primavera,30,Pierre,7,0,50,1,flor
+Carrot,Cenoura,primavera,,Pontos de sementes,3,0,35,1,vegetal
+Cauliflower,Couve-flor,primavera,80,Pierre,12,0,175,1,vegetal
+Coffee Bean,Grão de café,primavera|verao,2500,Carrinho viajante,10,2,15,4,semente
+Garlic,Alho,primavera,40,Pierre (ano 2+),4,0,60,1,vegetal
+Green Bean,Vagem,primavera,60,Pierre,10,3,40,1,vegetal
+Kale,Couve,primavera,70,Pierre,6,0,110,1,vegetal
+Parsnip,Chirívia,primavera,20,Pierre,4,0,35,1,vegetal
+Potato,Batata,primavera,50,Pierre,6,0,80,1,vegetal
+Rhubarb,Ruibarbo,primavera,100,Oásis,13,0,220,1,fruta
+Strawberry,Morango,primavera,100,Festival dos Ovos,8,4,120,1,fruta
+Tulip,Tulipa,primavera,20,Pierre,6,0,30,1,flor
+Unmilled Rice,Arroz com casca,primavera,40,Pierre,8,0,30,1,vegetal
+Blueberry,Mirtilo,verao,80,Pierre,13,4,50,3,fruta
+Corn,Milho,verao|outono,150,Pierre,14,4,50,1,vegetal
+Hops,Lúpulo,verao,60,Pierre,11,1,25,1,vegetal
+Hot Pepper,Pimenta,verao,40,Pierre,5,3,40,1,fruta
+Melon,Melão,verao,80,Pierre,12,0,250,1,fruta
+Poppy,Papoula,verao,100,Pierre,7,0,140,1,flor
+Radish,Rabanete,verao,40,Pierre,6,0,90,1,vegetal
+Red Cabbage,Repolho roxo,verao,100,Pierre (ano 2+),9,0,260,1,vegetal
+Starfruit,Carambola,verao,400,Oásis,13,0,750,1,fruta
+Summer Spangle,Miçanga-de-verão,verao,50,Pierre,8,0,90,1,flor
+Summer Squash,Abobrinha amarela,verao,,Pontos de sementes,6,3,45,1,vegetal
+Sunflower,Girassol,verao|outono,200,Pierre,8,0,80,1,flor
+Tomato,Tomate,verao,50,Pierre,11,4,60,1,vegetal
+Wheat,Trigo,verao|outono,10,Pierre,4,0,25,1,vegetal
+Amaranth,Amaranto,outono,70,Pierre,7,0,150,1,vegetal
+Artichoke,Alcachofra,outono,30,Pierre (ano 2+),8,0,160,1,vegetal
+Beet,Beterraba,outono,20,Oásis,6,0,100,1,vegetal
+Bok Choy,Acelga chinesa,outono,50,Pierre,4,0,80,1,vegetal
+Broccoli,Brócolis,outono,,Pontos de sementes,8,4,70,1,vegetal
+Cranberries,Oxicoco,outono,240,Pierre,7,5,75,2,fruta
+Eggplant,Berinjela,outono,20,Pierre,5,5,60,1,vegetal
+Fairy Rose,Rosa-das-fadas,outono,200,Pierre,12,0,290,1,flor
+Grape,Uva,outono,60,Pierre,10,3,80,1,fruta
+Pumpkin,Abóbora,outono,100,Pierre,13,0,320,1,vegetal
+Yam,Inhame,outono,60,Pierre,10,0,160,1,vegetal
+Powdermelon,Melão-de-neve,inverno,,Pontos de sementes,7,0,60,1,fruta
+Ancient Fruit,Fruta ancestral,primavera|verao|outono,,Semente ancestral,28,7,550,1,fruta
+Cactus Fruit,Fruto do cacto,estufa,150,Oásis,12,3,75,1,fruta
+Pineapple,Abacaxi,verao,,Mercador da ilha,14,7,300,1,fruta
+Taro Root,Taro,verao,,Ilha Gengibre,10,0,100,1,vegetal
+Sweet Gem Berry,Baga preciosa,outono,1000,Carrinho viajante,24,0,3000,1,especial

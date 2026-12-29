@@ -1,0 +1,31 @@
+habilidade,nivel,profissao,requer,efeito
+Agricultura,5,Rancher,,produtos animais valem +20%
+Agricultura,5,Tiller,,colheitas valem +10%
+Agricultura,10,Coopmaster,Rancher,amizade mais rápida no galinheiro e incubação pela metade
+Agricultura,10,Shepherd,Rancher,amizade mais rápida no celeiro e ovelhas produzem antes
+Agricultura,10,Artisan,Tiller,bens artesanais valem +40%
+Agricultura,10,Agriculturist,Tiller,colheitas crescem 10% mais rápido
+Mineração,5,Miner,,+1 minério por veio
+Mineração,5,Geologist,,chance de gemas em par
+Mineração,10,Blacksmith,Miner,barras valem +50%
+Mineração,10,Prospector,Miner,dobra a chance de carvão
+Mineração,10,Excavator,Geologist,dobra a chance de geodos
+Mineração,10,Gemologist,Geologist,gemas valem +30%
+Coleta,5,Forester,,+25% de madeira
+Coleta,5,Gatherer,,chance de coletar em dobro
+Coleta,10,Lumberjack,Forester,árvores comuns podem dar madeira de lei
+Coleta,10,Tapper,Forester,xaropes valem +25%
+Coleta,10,Botanist,Gatherer,itens coletados sempre de irídio
+Coleta,10,Tracker,Gatherer,mostra itens coletáveis fora da tela
+Pesca,5,Fisher,,peixes valem +25%
+Pesca,5,Trapper,,covos mais baratos
+Pesca,10,Angler,Fisher,peixes valem +50%
+Pesca,10,Pirate,Fisher,dobra a chance de tesouro
+Pesca,10,Mariner,Trapper,covos não pegam lixo
+Pesca,10,Luremaster,Trapper,covos dispensam isca
+Combate,5,Fighter,,+10% de dano e +15 de vida
+Combate,5,Scout,,+50% de chance crítica
+Combate,10,Brute,Fighter,+15% de dano
+Combate,10,Defender,Fighter,+25 de vida
+Combate,10,Acrobat,Scout,recarga do golpe especial pela metade
+Combate,10,Desperado,Scout,críticos mais fortes

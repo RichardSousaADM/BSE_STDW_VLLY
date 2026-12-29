@@ -1,0 +1,24 @@
+nome,categoria,preco
+Copper Ore,minerio,5
+Iron Ore,minerio,10
+Gold Ore,minerio,25
+Iridium Ore,minerio,100
+Radioactive Ore,minerio,300
+Coal,minerio,15
+Quartz,mineral,25
+Earth Crystal,mineral,50
+Frozen Tear,mineral,75
+Fire Quartz,mineral,100
+Topaz,gema,80
+Amethyst,gema,100
+Aquamarine,gema,180
+Jade,gema,200
+Emerald,gema,250
+Ruby,gema,250
+Diamond,gema,750
+Prismatic Shard,gema,2000
+Geode,geodo,50
+Frozen Geode,geodo,100
+Magma Geode,geodo,150
+Omni Geode,geodo,0
+Pearl,especial,2500

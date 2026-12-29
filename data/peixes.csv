@@ -1,0 +1,66 @@
+nome,preco,local,horario,estacoes,clima,dificuldade,tipo
+Pufferfish,200,Oceano,12-16,verao,sol,80,comum
+Anchovy,30,Oceano,qualquer,primavera|outono,qualquer,30,comum
+Tuna,100,Oceano,6-19,verao|inverno,qualquer,70,comum
+Sardine,40,Oceano,6-19,primavera|outono|inverno,qualquer,30,comum
+Bream,45,Rio,18-2,todas,qualquer,35,comum
+Largemouth Bass,100,Lago da montanha,6-19,todas,qualquer,50,comum
+Smallmouth Bass,50,Rio|Lago da floresta,qualquer,primavera|outono,qualquer,28,comum
+Rainbow Trout,65,Rio|Lago da montanha,6-19,verao,sol,45,comum
+Salmon,75,Rio,6-19,outono,qualquer,50,comum
+Walleye,105,Rio|Lagos,12-2,outono,chuva,45,comum
+Perch,55,Rio|Lagos,qualquer,inverno,qualquer,35,comum
+Carp,30,Lago da montanha|Floresta secreta|Esgoto,qualquer,primavera|verao|outono,qualquer,15,comum
+Catfish,200,Rio,6-24,primavera|outono,chuva,75,comum
+Pike,100,Rio|Lago da floresta,qualquer,verao|inverno,qualquer,60,comum
+Sunfish,30,Rio,6-19,primavera|verao,sol,30,comum
+Red Mullet,75,Oceano,6-19,verao|inverno,qualquer,55,comum
+Herring,30,Oceano,qualquer,primavera|inverno,qualquer,25,comum
+Eel,85,Oceano,16-2,primavera|outono,chuva,70,comum
+Octopus,150,Oceano,6-13,verao,qualquer,95,comum
+Red Snapper,50,Oceano,6-19,verao|outono,chuva,40,comum
+Squid,80,Oceano,18-2,inverno,qualquer,75,comum
+Sea Cucumber,75,Oceano,6-19,outono|inverno,qualquer,40,comum
+Super Cucumber,250,Oceano,18-2,verao|outono,qualquer,80,comum
+Ghostfish,45,Minas 20 e 60,qualquer,todas,qualquer,50,caverna
+Stonefish,300,Minas 20,qualquer,todas,qualquer,65,caverna
+Ice Pip,500,Minas 60,qualquer,todas,qualquer,85,caverna
+Lava Eel,700,Minas 100|Vulcão,qualquer,todas,qualquer,90,caverna
+Sandfish,75,Deserto,6-20,todas,qualquer,65,comum
+Scorpion Carp,150,Deserto,6-20,todas,qualquer,90,comum
+Flounder,100,Oceano,6-20,primavera|verao,qualquer,50,comum
+Midnight Carp,150,Lago da montanha|Lago da floresta,22-2,outono|inverno,qualquer,55,comum
+Sturgeon,200,Lago da montanha,6-19,verao|inverno,qualquer,78,comum
+Tiger Trout,150,Rio,6-19,outono|inverno,qualquer,60,comum
+Bullhead,75,Lago da montanha,qualquer,todas,qualquer,46,comum
+Tilapia,75,Oceano,6-14,verao|outono,qualquer,50,comum
+Chub,50,Lago da montanha|Rio da floresta,qualquer,todas,qualquer,35,comum
+Dorado,100,Rio da floresta,6-19,verao,qualquer,78,comum
+Albacore,75,Oceano,6-11|18-2,outono|inverno,qualquer,60,comum
+Shad,60,Rio,9-2,primavera|verao|outono,chuva,45,comum
+Lingcod,120,Rio|Lago da montanha,qualquer,inverno,qualquer,85,comum
+Halibut,80,Oceano,6-11|19-2,primavera|verao|inverno,qualquer,50,comum
+Woodskip,75,Floresta secreta,qualquer,todas,qualquer,50,comum
+Void Salmon,150,Pântano da bruxa,qualquer,todas,qualquer,80,comum
+Slimejack,100,Toca dos insetos mutantes,qualquer,todas,qualquer,55,comum
+Midnight Squid,100,Submarino,17-2,inverno,qualquer,55,mercado_noturno
+Spook Fish,220,Submarino,17-2,inverno,qualquer,60,mercado_noturno
+Blobfish,500,Submarino,17-2,inverno,qualquer,75,mercado_noturno
+Stingray,180,Enseada pirata,qualquer,todas,qualquer,80,ilha
+Lionfish,100,Oceano da Ilha Gengibre,qualquer,todas,qualquer,50,ilha
+Blue Discus,120,Rio e lago da Ilha Gengibre,qualquer,todas,qualquer,60,ilha
+Crimsonfish,1500,Píer leste da praia,qualquer,verao,qualquer,95,lendario
+Angler,900,Ponte ao norte do JojaMart,qualquer,outono,qualquer,85,lendario
+Legend,5000,Lago da montanha,qualquer,primavera,chuva,110,lendario
+Glacierfish,1000,Rio da floresta,qualquer,inverno,qualquer,100,lendario
+Mutant Carp,2000,Esgoto,qualquer,todas,qualquer,80,lendario
+Lobster,120,Oceano,qualquer,todas,qualquer,,gaiola
+Crab,100,Oceano,qualquer,todas,qualquer,,gaiola
+Cockle,50,Oceano,qualquer,todas,qualquer,,gaiola
+Mussel,30,Oceano,qualquer,todas,qualquer,,gaiola
+Shrimp,60,Oceano,qualquer,todas,qualquer,,gaiola
+Oyster,40,Oceano,qualquer,todas,qualquer,,gaiola
+Clam,50,Oceano,qualquer,todas,qualquer,,gaiola
+Crayfish,75,Água doce,qualquer,todas,qualquer,,gaiola
+Snail,65,Água doce,qualquer,todas,qualquer,,gaiola
+Periwinkle,20,Água doce,qualquer,todas,qualquer,,gaiola

@@ -1,0 +1,12 @@
+animal,construcao,preco_compra,produto,preco_produto,intervalo_dias
+Chicken,Coop,800,Egg|Large Egg,50|95,1
+Void Chicken,Big Coop,,Void Egg,65,1
+Golden Chicken,Coop,,Golden Egg,500,1
+Duck,Big Coop,1200,Duck Egg|Duck Feather,95|250,2
+Rabbit,Deluxe Coop,8000,Wool|Rabbit's Foot,340|565,4
+Dinosaur,Big Coop,,Dinosaur Egg,350,7
+Cow,Barn,1500,Milk|Large Milk,125|190,1
+Goat,Big Barn,4000,Goat Milk|Large Goat Milk,225|345,2
+Sheep,Deluxe Barn,8000,Wool,340,3
+Pig,Deluxe Barn,16000,Truffle,625,1
+Ostrich,Barn,,Ostrich Egg,600,7

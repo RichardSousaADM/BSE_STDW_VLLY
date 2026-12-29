@@ -1,0 +1,31 @@
+maquina,entrada,saida,tempo,regra_preco
+Keg,Fruta,Wine,~7 dias,3 x base
+Keg,Vegetal,Juice,~4 dias,2.25 x base
+Keg,Wheat,Beer,~1 dia,200
+Keg,Hops,Pale Ale,~2 dias,300
+Keg,Honey,Mead,10 h,200
+Keg,Coffee Bean x5,Coffee,2 h,150
+Keg,Tea Leaves,Green Tea,3 h,100
+Keg,Rice,Vinegar,10 h,100
+Preserves Jar,Fruta,Jelly,~3 dias,2 x base + 50
+Preserves Jar,Vegetal,Pickles,~3 dias,2 x base + 50
+Preserves Jar,Sturgeon Roe,Caviar,~4 dias,500
+Cheese Press,Milk,Cheese,200 min,230
+Cheese Press,Goat Milk,Goat Cheese,200 min,400
+Mayonnaise Machine,Egg,Mayonnaise,3 h,190
+Mayonnaise Machine,Duck Egg,Duck Mayonnaise,3 h,375
+Mayonnaise Machine,Void Egg,Void Mayonnaise,3 h,275
+Mayonnaise Machine,Dinosaur Egg,Dinosaur Mayonnaise,3 h,800
+Loom,Wool,Cloth,4 h,470
+Oil Maker,Truffle,Truffle Oil,6 h,1065
+Oil Maker,Corn|Sunflower|Sunflower Seeds,Oil,variável,100
+Bee House,flor próxima (opcional),Honey,4 dias,100 + 2 x preço da flor
+Dehydrator,Fruta x5,Dried Fruit,1 noite,7.5 x base + 25
+Dehydrator,Cogumelo x5,Dried Mushrooms,1 noite,7.5 x base + 25
+Dehydrator,Grape x5,Raisins,1 noite,600
+Fish Smoker,Peixe + Coal,Smoked Fish,50 min,2 x preço do peixe
+Furnace,Copper Ore x5 + Coal,Copper Bar,30 min,60
+Furnace,Iron Ore x5 + Coal,Iron Bar,2 h,120
+Furnace,Gold Ore x5 + Coal,Gold Bar,5 h,250
+Furnace,Iridium Ore x5 + Coal,Iridium Bar,8 h,1000
+Furnace,Radioactive Ore x5 + Coal,Radioactive Bar,10 h,3000
